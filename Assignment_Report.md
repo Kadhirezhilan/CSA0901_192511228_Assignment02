@@ -1,7 +1,7 @@
 # Programming in Java – Assignment 2 (CO2)
 
 **Title:** Strings and the Java Collection Framework  
-**Student Name:** Kadhirezhilan  
+**Student Name:** Kadhirezhilan. D  
 **Register Number:** 192511228  
 **GitHub Link:** https://github.com/Kadhirezhilan/CSA0901_192511228_Assignment02.git  
 **Java Version:** JDK 8 or later

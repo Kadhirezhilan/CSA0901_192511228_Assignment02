@@ -1,6 +1,6 @@
 # CO2 Java Assignment 2 – Strings and Collections
 
-**Student Name:** Kadhirezhilan
+**Student Name:** Kadhirezhilan. D
 
 **Register Number:** 192511228  
 **Java Version:** JDK 8 or later  
